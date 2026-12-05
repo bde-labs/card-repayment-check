@@ -1,0 +1,49 @@
+{
+  "method": {
+    "days_per_month": "365/12",
+    "promo_switch": "from_expiry_month",
+    "year_rounding": "half_up"
+  },
+  "balances": [
+    {
+      "id": "promo",
+      "balance": "500",
+      "apr": "0",
+      "promo": {
+        "apr": "0",
+        "last_month": 6,
+        "then_apr": "0.17"
+      }
+    },
+    {
+      "id": "mid",
+      "balance": "250",
+      "apr": "0.17"
+    },
+    {
+      "id": "high",
+      "balance": "250",
+      "apr": "0.21"
+    },
+    {
+      "id": "extra",
+      "balance": "1",
+      "apr": "0"
+    }
+  ],
+  "min_payment": {
+    "pct": "0.02",
+    "floor": "20"
+  },
+  "cycle_min_payment": "20",
+  "stated": {
+    "display": "8 years",
+    "rounding": "dollar",
+    "months": 94,
+    "never": false,
+    "total_cost": "1872",
+    "pay36": "35",
+    "total36": "1276",
+    "savings36": "596"
+  }
+}
