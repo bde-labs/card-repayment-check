@@ -1,0 +1,234 @@
+[
+  {
+    "method": {
+      "days_per_month": "365/12",
+      "promo_switch": "from_expiry_month",
+      "year_rounding": "half_up"
+    },
+    "balances": [
+      {
+        "id": "promo",
+        "balance": "500",
+        "apr": "0",
+        "promo": {
+          "apr": "0",
+          "last_month": 6,
+          "then_apr": "0.17"
+        }
+      },
+      {
+        "id": "mid",
+        "balance": "250",
+        "apr": "0.17"
+      },
+      {
+        "id": "high",
+        "balance": "250",
+        "apr": "0.21"
+      }
+    ],
+    "min_payment": {
+      "pct": "0.02",
+      "floor": "20"
+    },
+    "cycle_min_payment": "20",
+    "stated": {
+      "display": "9 years",
+      "rounding": "dollar",
+      "months": 110,
+      "never": false,
+      "total_cost": "1872",
+      "pay36": "35",
+      "total36": "1276",
+      "savings36": "596"
+    },
+    "id": "fail-months-tolerance"
+  },
+  {
+    "method": {
+      "days_per_month": "365/12",
+      "promo_switch": "from_expiry_month",
+      "year_rounding": "half_up"
+    },
+    "balances": [
+      {
+        "id": "card",
+        "balance": "5000",
+        "apr": "0.2499"
+      }
+    ],
+    "min_payment": {
+      "pct": "0.02",
+      "floor": "35"
+    },
+    "cycle_min_payment": "100",
+    "stated": {
+      "display": "10 years",
+      "rounding": "cent",
+      "months": 120,
+      "never": false,
+      "total_cost": null,
+      "pay36": "198.77",
+      "total36": "7155.72",
+      "savings36": null
+    },
+    "id": "fail-never-stated-years"
+  },
+  {
+    "method": {
+      "days_per_month": "365/12",
+      "promo_switch": "from_expiry_month",
+      "year_rounding": "half_up"
+    },
+    "balances": [
+      {
+        "id": "promo",
+        "balance": "500",
+        "apr": "0",
+        "promo": {
+          "apr": "0",
+          "last_month": 6,
+          "then_apr": "0.17"
+        }
+      },
+      {
+        "id": "mid",
+        "balance": "250",
+        "apr": "0.17"
+      },
+      {
+        "id": "high",
+        "balance": "250",
+        "apr": "0.21"
+      }
+    ],
+    "min_payment": {
+      "pct": "0.02",
+      "floor": "20"
+    },
+    "cycle_min_payment": "20",
+    "stated": {
+      "display": "8 years",
+      "rounding": "cent",
+      "months": 94,
+      "never": false,
+      "total_cost": "1872.38",
+      "pay36": "39.00",
+      "total36": "1276.20",
+      "savings36": "596.18"
+    },
+    "id": "fail-pay36-tolerance"
+  },
+  {
+    "method": {
+      "days_per_month": "365/12",
+      "promo_switch": "from_expiry_month",
+      "year_rounding": "half_up"
+    },
+    "balances": [
+      {
+        "id": "card",
+        "balance": "700",
+        "apr": "0.15"
+      }
+    ],
+    "min_payment": {
+      "pct": "0.02",
+      "floor": "20"
+    },
+    "cycle_min_payment": "20",
+    "stated": {
+      "display": "4 years",
+      "rounding": "dollar",
+      "months": 47,
+      "never": false,
+      "total_cost": "926",
+      "pay36": "24",
+      "total36": "874",
+      "savings36": "53"
+    },
+    "id": "fail-savings-unrounded"
+  },
+  {
+    "method": {
+      "days_per_month": "365/12",
+      "promo_switch": "from_expiry_month",
+      "year_rounding": "half_up"
+    },
+    "balances": [
+      {
+        "id": "card",
+        "balance": "500",
+        "apr": "0.12"
+      }
+    ],
+    "min_payment": {
+      "pct": "0.02",
+      "floor": "20"
+    },
+    "cycle_min_payment": "20",
+    "stated": {
+      "display": "2 years",
+      "rounding": "cent",
+      "months": 29,
+      "never": false,
+      "total_cost": "578.26",
+      "pay36": "16.61",
+      "total36": "597.96",
+      "savings36": "0"
+    },
+    "id": "fail-skip-36-present"
+  },
+  {
+    "method": {
+      "days_per_month": "365/12",
+      "promo_switch": "from_expiry_month",
+      "year_rounding": "half_up"
+    },
+    "balances": [
+      {
+        "id": "def",
+        "balance": "1000",
+        "apr": "0.1499",
+        "deferred_interest": {
+          "months_left": 2
+        }
+      },
+      {
+        "id": "mid",
+        "balance": "2000",
+        "apr": "0.1999"
+      },
+      {
+        "id": "high",
+        "balance": "500",
+        "apr": "0.2499"
+      }
+    ],
+    "min_payment": {
+      "pct": "0.02",
+      "floor": "75"
+    },
+    "cycle_min_payment": "75",
+    "stated": {
+      "display": "9 years",
+      "rounding": "cent",
+      "months": 103,
+      "allocation": [
+        {
+          "balance": "mid",
+          "amount": "525.00"
+        }
+      ],
+      "never": false,
+      "total_cost": "7656.92",
+      "pay36": "128.78",
+      "total36": "4636.08",
+      "savings36": "3020.84"
+    },
+    "payment": {
+      "amount": "600"
+    },
+    "id": "fail-allocation-wrong-bucket"
+  }
+]
