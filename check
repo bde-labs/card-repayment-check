@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -e
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -t . -v
+python3 -B -m card_repayment_check samples/valid.json
+python3 -B -m card_repayment_check --json samples/valid.json >/dev/null
+status=0
+python3 -B -m card_repayment_check samples/fail.json >/dev/null || status=$?
+[ "$status" -eq 1 ]
+for fixture in tests/fixtures/invalid_json.json tests/fixtures/negative_apr.json tests/fixtures/four_balances.json; do
+  status=0
+  python3 -B -m card_repayment_check "$fixture" 2>/dev/null || status=$?
+  [ "$status" -eq 2 ]
+done
